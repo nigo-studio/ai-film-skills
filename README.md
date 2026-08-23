@@ -7,12 +7,21 @@ Two Claude Code skills from the production pipeline behind [CROW LINE](https://w
 | [`video-prompt-director`](.claude/skills/video-prompt-director/) | Turns a short scene direction into one rigorous, submit-ready prompt for Seedance 2.5 reference-to-video generation — reference role mapping, staged event script, camera and audio design included. |
 | [`character-consistency`](.claude/skills/character-consistency/) | Keeps one character identical across every generated shot. Expands a short Character Brief into ultra-detailed prompts and builds a three-panel character sheet (bust-up / full body front / full body rear) to ride as an identity reference on everything. |
 
-## Install
+## Download
 
-This repo is a starter kit — clone it and open the folder in Claude Code. That's the whole setup:
+**[⬇ Download the ZIP](https://github.com/nigo-studio/ai-film-skills/archive/refs/heads/main.zip)** — or use the green **Code** button at the top of this page and pick **Download ZIP**. Unzip it anywhere.
+
+With git instead:
 
 ```bash
 git clone https://github.com/nigo-studio/ai-film-skills.git
+```
+
+## Set up
+
+This repo is a starter kit — open the folder in Claude Code. That's the whole setup:
+
+```bash
 cd ai-film-skills
 claude
 ```
