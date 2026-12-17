@@ -17,6 +17,8 @@ With git instead:
 git clone https://github.com/nigo-studio/ai-film-skills.git
 ```
 
+Or **[run AI Film Skills in your browser](https://socialistic.ai/en/skill/ai-film-skills-c2464e?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)** directly with no local setup.
+
 ## What you need
 
 - **Claude Code** — the desktop app or the terminal, either one. **You don't need to be a terminal person.** The skills are instruction files Claude Code loads, so there is nothing to build and nothing to configure.
